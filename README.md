@@ -5,7 +5,7 @@ Dunia 3D kecil yang berjalan di browser, dibuat dengan **Three.js r160** (WebGL)
 Trinity General School dari Blue Archive: kapel gotik, plaza marmer, air mancur, taman mawar, dan meja teh.
 Semua model dirakit dari bentuk dasar Three.js; tidak ada aset resmi game yang dipakai.
 
-##Nama Anggota :
+## Nama Anggota :
 -M Arga Pratama Raksajiwa (5520125070)
 -Tamara Putri Dewanti (5520125090)
 -Naza Wiratama Ashobulahyar (5520125083)
