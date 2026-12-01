@@ -6,9 +6,9 @@ Trinity General School dari Blue Archive: kapel gotik, plaza marmer, air mancur,
 Semua model dirakit dari bentuk dasar Three.js; tidak ada aset resmi game yang dipakai.
 
 ## Nama Anggota :
--M Arga Pratama Raksajiwa (5520125070)
--Tamara Putri Dewanti (5520125090)
--Naza Wiratama Ashobulahyar (5520125083)
+- M Arga Pratama Raksajiwa (5520125070)
+- Tamara Putri Dewanti (5520125090)
+- Naza Wiratama Ashobulahyar (5520125083)
 
 ## Kontrol
 
