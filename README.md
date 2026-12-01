@@ -5,6 +5,11 @@ Dunia 3D kecil yang berjalan di browser, dibuat dengan **Three.js r160** (WebGL)
 Trinity General School dari Blue Archive: kapel gotik, plaza marmer, air mancur, taman mawar, dan meja teh.
 Semua model dirakit dari bentuk dasar Three.js; tidak ada aset resmi game yang dipakai.
 
+##Nama Anggota :
+-M Arga Pratama Raksajiwa (5520125070)
+-Tamara Putri Dewanti (5520125090)
+-Naza Wiratama Ashobulahyar (5520125083)
+
 ## Kontrol
 
 | Aksi | Cara |
@@ -65,7 +70,3 @@ docs/screenshots/     tangkapan layar untuk laporan
 
 Latar statis (tidak bisa dipilih): `js/latar/tanah.js`, `plaza.js`, `dinding.js`, `pagar.js`, `sayap.js`, `kapel.js`, `bunga.js`, `hutan.js`.
 
-**Menambah benda baru:** buat `js/objek/<nama>.js` yang mengekspor `buatXxx(ctx)` dan mengembalikan `THREE.Group`
-(titik asal = pusat dasar benda), impor di `js/penempatan/set-teh.js` atau `taman.js`, lalu daftarkan dengan
-`daftar('id', 'Nama di panel', buatXxx(ctx), x, z)`. `ctx` berisi material bersama (`ctx.mat`) dan daftar lampu/kaca/foto.
-Untuk memindahkan posisi awal benda, cukup ubah angka x / z di file penempatan.
